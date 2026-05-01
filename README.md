@@ -22,7 +22,7 @@ Analyze airline customer data to identify key factors influencing customer satis
 
 ---
 
-## 🔍 Key Analysis Performed
+# Key Analysis Performed
 
 * Data cleaning and preprocessing (handling missing values)
 * Exploratory Data Analysis (EDA)
